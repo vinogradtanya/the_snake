@@ -26,6 +26,7 @@ TIMEOUT_ASSERT_MSG = (
 
 
 def import_the_snake():
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     import the_snake  # noqa
 
 
