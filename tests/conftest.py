@@ -1,5 +1,7 @@
 import os
 import sys
+# Установить переменную окружения, дочерний процесс spawn унаследует её
+os.environ["PYTHONPATH"] = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + os.pathsep + os.environ.get("PYTHONPATH", "")
 from multiprocessing import Process
 from pathlib import Path
 from typing import Any
